@@ -1,22 +1,4 @@
 
-<p align="center">
-  <a href="https://bitreed-pocket-garden.patch-34.chatgpt.site/?lang=en"><img src="media/bitreed-box.webp" width="100%" alt="Bitreed — A pocket-sized orchestra for REAPER · Patch34"></a>
-</p>
-## Music for games that don’t exist
-<p align="center">
-  <strong><a href="https://bitreed-pocket-garden.patch-34.chatgpt.site/?lang=en#listen">Listen &amp; mix</a></strong> &nbsp; · &nbsp;
-  <a href="https://bitreed-pocket-garden.patch-34.chatgpt.site/?lang=en#video">Video · 0:43</a> &nbsp; · &nbsp;
-  <a href="https://github.com/patch-34/bitreed-pocket-garden/raw/main/downloads/Bitreed_Quartet_Setup_1.5.0.zip">Download ZIP · 1.5.0</a> &nbsp; · &nbsp;
-  <a href="#reapack">ReaPack</a> &nbsp; · &nbsp;
-  <a href="README_RU.md">Русский</a>
-</p>
-
-**Four JSFX instruments for REAPER** · 22 factory presets · No VST or Kontakt required
-
-A quartet has taken over the windowsill. A daisy plays the melody, a radish plays bass, a mushroom sits at the keys and a pumpkin keeps time. Play a few notes and watch them move.
-
-
-
 [**ReaUI Builder**](https://github.com/patch-34/reauibuilder) is a visual layout editor for ReaImGui interfaces in REAPER. And it will be ready soon. Very soon. I hope it will be ready soon. God, help me to have it ready soon.
 
 <picture>
