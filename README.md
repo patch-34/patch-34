@@ -1,4 +1,16 @@
 
+[**Bitreed Pocket Garden**](https://github.com/patch-34/bitreed-pocket-garden) is a  pocket-sized orchestra for REAPER. Four free JSFX instruments with chiptune-inspired sounds and animated pixel art characters.
+
+<picture>
+  <img alt="ReaUI Builder" src="assets/bitreed-box.png" width="960">
+</picture>
+
+Four JSFX instruments for REAPER · 22 factory presets · No VST or Kontakt required
+
+A quartet has taken over the windowsill. A daisy plays the melody, a radish plays bass, a mushroom sits at the keys and a pumpkin keeps time. Play a few notes and watch them move.
+
+
+
 [**ReaUI Builder**](https://github.com/patch-34/reauibuilder) is a visual layout editor for ReaImGui interfaces in REAPER. And it will be ready soon. Very soon. I hope it will be ready soon. God, help me to have it ready soon.
 
 <picture>
