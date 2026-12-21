@@ -2,7 +2,7 @@
 [**Bitreed Pocket Garden**](https://github.com/patch-34/bitreed-pocket-garden) is a  pocket-sized orchestra for REAPER. Four free JSFX instruments with chiptune-inspired sounds and animated pixel art characters.
 
 <picture>
-  <img alt="ReaUI Builder" src="assets/bitreed-box.png" width="700">
+  <img alt="ReaUI Builder" src="assets/bitreed-box.png" width="650">
 </picture>
 
 <br>
