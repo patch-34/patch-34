@@ -5,7 +5,7 @@
   <img alt="ReaUI Builder" src="assets/bitreed-box.png" width="560">
 </picture>
 
-Four JSFX instruments for REAPER · 22 factory presets · No VST or Kontakt required
+**Four JSFX instruments for REAPER** · 22 factory presets · No VST or Kontakt required
 
 A quartet has taken over the windowsill. A daisy plays the melody, a radish plays bass, a mushroom sits at the keys and a pumpkin keeps time. Play a few notes and watch them move.
 
